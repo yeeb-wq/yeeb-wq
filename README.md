@@ -113,69 +113,6 @@ me.say_hi()
 
 ---
 
-## 🌿 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💧 AquaSense
-**IoT Smart Water Management System** *(Ongoing)*
-
-Real-time multi-zone water monitoring & automated valve control for sustainable conservation.
-
-**Stack:** `Flutter` `FastAPI` `MongoDB` `Firebase` `MQTT` `ESP32`
-**Team:** 6 Engineers
-
-[![Mobile App](https://img.shields.io/badge/📱_Mobile_App-181717?style=flat&logo=github&logoColor=white)](https://github.com/Ishan101-hub/sdgp-se24-aquasense-mobile.git)
-[![Landing Page](https://img.shields.io/badge/🌐_Landing_Page-181717?style=flat&logo=github&logoColor=white)](https://github.com/Ishan101-hub/sdgp-se-24-aqua-sense--landing-page.git)
-[![Live Site](https://img.shields.io/badge/🔗_aquasense.lk-ff69b4?style=flat&logoColor=white)](https://www.aquasense.lk)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛒 HomeTQ E-Commerce
-**Full Stack Web Platform** *(2026)*
-
-Product catalog, user authentication & session-based shopping basket.
-
-**Stack:** `HTML5` `CSS3` `PHP` `MySQL`
-
-[![View Repo](https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github&logoColor=white)](https://github.com/yeeb-wq/HomeTQ-E-Commerce-website.git)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚖️ SDG Gender Equality App
-**Social Impact Web App** *(2025)*
-
-Responsive awareness platform promoting gender equality via interactive UI.
-
-**Stack:** `HTML5` `CSS3` `JavaScript`
-**Team:** 4 Members
-
-[![View Repo](https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github&logoColor=white)](https://github.com/yeeb-wq/IIT-web-G8---G2.git)
-
-</td>
-<td width="50%" valign="top">
-
-### 🚦 Traffic Flow Analyzer
-**Data Analysis Program** *(2024)*
-
-Histogram-based vehicle movement analysis at road junctions to support traffic evaluation.
-
-**Stack:** `Python` `NumPy` `Matplotlib`
-
-[![View Repo](https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github&logoColor=white)](https://github.com/yeeb-wq/Python-program.git)
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🎓 Education
 
 | | Qualification | Institution | Year |
@@ -186,16 +123,6 @@ Histogram-based vehicle movement analysis at road junctions to support traffic e
 | 🏅 | 9 A's — GCE O/Ls | Visakha Vidyalaya, Colombo 05 | 2018 |
 | ⭐ | Grade 5 Scholarship Exam | Visakha Vidyalaya, Colombo 05 | 2012 |
 
-### 📊 Academic Highlights — Year 2
-
-```
-Software Engineering Practice & Principles  ████████████████████  87%  ⭐ Best Score
-Object-Oriented Programming                 ████████████████░░░░  72%
-Software Dev Group Project                  ███████████████░░░░░  71%
-Database Systems                            ██████████████░░░░░░  69%
-```
-
----
 
 ## 🌟 Leadership & Activities
 
