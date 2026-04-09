@@ -138,16 +138,6 @@ me.say_hi()
 
 ---
 
-## 📜 Certificates
-
-| Certificate | Organizer | Year |
-|:---|:---|:---:|
-| 🌟 Road to Legacy 2.0 | IEE USJ × IEEE Student Branch | 2025 |
-| 💼 Skill Up 3.0: Industry Survival | Leo Club of IIT | 2025 |
-| 🔍 IEEE WIE Sherlock 3.0 | Secretarial Volunteer | 2026 |
-
----
-
 ## 📈 GitHub Analytics
 
 <div align="center">
